@@ -8,6 +8,10 @@ Video Tutorials
 * ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by TeleStream
 * [YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE) with beginner and intermediate level tutorials that I found useful
 
+Podcasts
+--------
 
+* [MPU #384 - Screencasting with JF. Brissette](https://www.macsparky.com/blog/2017/7/mpu-384-screencasting-101-with-jf-brissette)
+* [MPU #74 - Workflows with Don Mac Allister](https://www.relay.fm/mpu/74)
 
 
