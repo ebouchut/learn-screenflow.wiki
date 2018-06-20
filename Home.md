@@ -8,6 +8,7 @@ Video Tutorials
 * ⭐⭐[ScreencastsOnline](https://screencastsonline.com/search/?s=screenflow) has a great series of video tutorials about _ScreenFlow_
 * ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by TeleStream
 * [YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE) with beginner and intermediate level tutorials that I found useful
+* [Training  about video Audio, Video, and music-related MacOS software](https://www.macprovideo.com/)
 
 Podcasts
 --------
