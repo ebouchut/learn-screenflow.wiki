@@ -20,4 +20,4 @@ Podcasts
 Setup and Equipment
 -------------------
 
-* [ScreencastsOnline Setup](https://screencastsonline.com/blog/my-setup/)
+* [ScreencastsOnline Setup](https://screencastsonline.com/blog/my-setup/) (hardware equipment, software, workflow)
