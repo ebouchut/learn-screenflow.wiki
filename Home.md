@@ -22,4 +22,4 @@ Setup and Equipment
 -------------------
 
 * [ScreencastsOnline Setup](https://screencastsonline.com/blog/my-setup/) (audio and video equipment, setup, software, workflows)
-* [Mel Aclaro Setup](https://www.melaclaro.com/2014/10/26/software-hardware-for-training-video-production) (recording, camera, sound, books, theory)
+* [Mel Aclaro Setup](https://www.melaclaro.com/2014/10/26/software-hardware-for-training-video-production) (recording/editing software, camera, sound, books, theory)
