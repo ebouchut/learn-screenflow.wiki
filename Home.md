@@ -5,11 +5,11 @@ Welcome to the learn-screenflow wiki!
 Video Tutorials
 ----------------
 
-* ⭐⭐[ScreencastsOnline](https://screencastsonline.com/search/?s=screenflow) has a great series of video tutorials about _ScreenFlow_
+* ⭐⭐**[ScreencastsOnline](https://screencastsonline.com/search/?s=screenflow)** has a great series of video tutorials about _ScreenFlow_
     * Screenflow V5 Part [1](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-1) | [2](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-2) | [3](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-3) | [4](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-4) | [5](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-5)
-* ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by TeleStream
+* ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by **TeleStream**
 * Mel Aclaro's [online course and free videos about screencasting in general and Screenflow / Camstasia](https://www.melaclaro.com/category/screenflow/)
-* A [YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE) of mine with beginner and intermediate level tutorials that I found useful
+* A **[YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE)** of mine with beginner and intermediate level tutorials that I found useful
 * [Video Trainings about audio, video, and music-related Mac software](https://www.macprovideo.com/)
 
 Podcasts
