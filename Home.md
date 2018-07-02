@@ -5,9 +5,8 @@ Welcome to the learn-screenflow wiki!
 Video Tutorials
 ----------------
 
-* ⭐⭐[ScreencastsOnline](https://screencastsonline.com/search/?s=screenflow) has a great 5 parts video tutorial about _ScreenFlow_
-    * Screenflow V5: Part [1](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-1) | [2](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-2) | [3](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-3) | [4](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-4) | [5](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-5)  
-What is described here is still current to V7.
+* [**ScreencastsOnline**](https://screencastsonline.com/search/?s=screenflow)
+    * ⭐⭐**Screenflow V5** (a great 5 parts video tutorial that still applies to V7): Part [1](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-1) | [2](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-2) | [3](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-3) | [4](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-4) | [5](https://screencastsonline.com/tutorials/utility-apps/screenflow-v5-part-5)  
     * [Screenflow V7](https://screencastsonline.com/tutorials/mac-apps/screenflow-7)
 * ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by **TeleStream**
 * [Screenflow V7 Essential Training](https://www.lynda.com/Screenflow-tutorials/ScreenFlow-7-Essential-Training/633859-2.html) on **Lynda.com**
