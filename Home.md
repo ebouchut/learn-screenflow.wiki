@@ -12,7 +12,7 @@ Video Tutorials
 * ⭐[Official ScreenFlow Tutorials Series](http://www.telestream.net/telestream-support/screen-flow/training.htm)  by **TeleStream**
 * [Screenflow V7 Essential Training](https://www.lynda.com/Screenflow-tutorials/ScreenFlow-7-Essential-Training/633859-2.html) on **Lynda.com**
 * Mel Aclaro's [online course and free videos about screencasting in general and Screenflow / Camstasia](https://www.melaclaro.com/category/screenflow/)
-* A **[YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE)** of mine with beginner and intermediate level tutorials that I found useful
+* My **[Screenflow YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE)** with beginner and intermediate level tutorials and videos that I found useful
 
 Podcasts
 --------
