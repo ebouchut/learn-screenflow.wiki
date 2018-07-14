@@ -13,7 +13,6 @@ Video Tutorials
 * [Screenflow V7 Essential Training](https://www.lynda.com/Screenflow-tutorials/ScreenFlow-7-Essential-Training/633859-2.html) on **Lynda.com**
 * Mel Aclaro's [online course and free videos about screencasting in general and Screenflow / Camstasia](https://www.melaclaro.com/category/screenflow/)
 * A **[YouTube Playlist](https://www.youtube.com/playlist?list=PLNwicjhsnUEoHWUaCKeRLc4tr_cGeoOiE)** of mine with beginner and intermediate level tutorials that I found useful
-* [Video Trainings about audio, video, and music-related Mac software](https://www.macprovideo.com/)
 
 Podcasts
 --------
