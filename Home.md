@@ -27,6 +27,7 @@ Setup and Equipment
 * [ScreencastsOnline Setup](https://screencastsonline.com/blog/my-setup/) (audio and video equipment, setup, software, workflows)
 * [Mel Aclaro Setup](https://www.melaclaro.com/2014/10/26/software-hardware-for-training-video-production) (recording/editing software, camera, sound, books, theory)
 * [The Podcast Host](https://www.podcastinsights.com/equipment/) (gear, hosting, software, music/media)
+* [Dynamic Microphones (Recording Hacks)](http://recordinghacks.com/2013/02/20/usb-dynamic-mic-shootout/)
 
 Music
 -----
